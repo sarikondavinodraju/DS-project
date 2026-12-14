@@ -147,7 +147,7 @@ export default function Layout() {
               <button className="btn-ghost !p-2" onClick={() => setBell(!bell)} aria-label="Notifications"><Bell size={18} /></button>
               {bell && <div className="absolute right-0 mt-2 w-56 glass !bg-[#0b1226] p-3 text-sm text-slate-300">No new notifications.</div>}
             </div>
-            <Link to="/" className="h-9 w-9 rounded-full overflow-hidden ring-1 ring-orange-400/40 shrink-0" aria-label="Profile">
+            <Link to="/profile" className="h-9 w-9 rounded-full overflow-hidden ring-1 ring-orange-400/40 shrink-0" aria-label={`${student.name} profile`} title="Profile">
               <StudentAvatar className="h-full w-full" alt="Profile" />
             </Link>
             <button className="btn-ghost !p-2 lg:hidden" onClick={() => setMenu(!menu)} aria-label="Menu" aria-expanded={menu}>{menu ? <X size={18} /> : <Menu size={18} />}</button>

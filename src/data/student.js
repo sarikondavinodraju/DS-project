@@ -5,9 +5,9 @@ const student = {
   rollNumber: '24102A030109',
   branch: 'Data Science',
   section: 'DS-2',
-  // Photo shown on the ID card (header avatar + profile card).
+  // Photo shown on the profile page, ID card and header avatar.
   // Drop your own image in "public/" and point this at it, e.g. '/student-photo.jpg'.
-  photo: '/student-photo.svg',
+  photo: '/id-card.jpeg',
   faculty: { name: 'S Bosu Babu', designation: 'FACULTY DESIGNATION' },
   github: 'YOUR_GITHUB_URL',
   linkedin: 'YOUR_LINKEDIN_URL'

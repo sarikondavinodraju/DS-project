@@ -17,6 +17,7 @@ function Counter({ to }) {
   return n
 }
 const Row = ({ k, v }) => <div><dt className="text-xs text-slate-400">{k}</dt><dd className="font-medium break-words">{v}</dd></div>
+const isReal = (value) => value && !String(value).startsWith('YOUR_') && String(value) !== 'FACULTY DESIGNATION'
 
 export default function DsHub() {
   const { experiments, done } = useStore()
@@ -55,16 +56,21 @@ export default function DsHub() {
           </div>
           <div className="border-t border-white/10 my-5" />
           <dl className="space-y-3">
-            <Row k="Student ID" v={student.studentId} /><Row k="Student Name" v={student.name} /><Row k="Roll Number" v={student.rollNumber} />
+            {isReal(student.studentId) && <Row k="Student ID" v={student.studentId} />}
+            <Row k="Student Name" v={student.name} /><Row k="Roll Number" v={student.rollNumber} />
             <Row k="Branch" v={student.branch} /><Row k="Section" v={student.section} />
           </dl>
           <div className="border-t border-white/10 my-5" />
           <h3 className="text-xs tracking-[0.25em] text-orange-300 mb-3">FACULTY</h3>
-          <dl className="space-y-3"><Row k="Name" v={student.faculty.name} /><Row k="Designation" v={student.faculty.designation} /></dl>
+          <dl className="space-y-3">
+            <Row k="Name" v={student.faculty.name} />
+            {isReal(student.faculty.designation) && <Row k="Designation" v={student.faculty.designation} />}
+          </dl>
           <div className="flex gap-3 mt-5">
             <a href={student.github} target="_blank" rel="noreferrer" className="btn-ghost"><Github size={16} />GitHub</a>
             <a href={student.linkedin} target="_blank" rel="noreferrer" className="btn-ghost"><Linkedin size={16} />LinkedIn</a>
           </div>
+          <Link to="/profile" className="btn-primary mt-5 w-full justify-center">View full profile <ArrowRight size={14} /></Link>
         </aside>
         <section className="lg:col-start-1 grid grid-cols-2 xl:grid-cols-4 gap-4" aria-label="Statistics">
           {stats.map(([n, l], i) => (

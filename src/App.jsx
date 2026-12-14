@@ -4,6 +4,7 @@ import Layout from './components/Layout'
 import { Spinner } from './components/ui'
 
 const Home = lazy(() => import('./pages/Home'))
+const Profile = lazy(() => import('./pages/Profile'))
 const DsHub = lazy(() => import('./pages/DsHub'))
 const Cc = lazy(() => import('./pages/Cc'))
 const Placeholder = lazy(() => import('./pages/Placeholder'))
@@ -25,6 +26,7 @@ export default function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
+          <Route path="/profile" element={<Profile />} />
           <Route path="/ds" element={<DsHub />} />
           <Route path="/cc" element={<Cc />} />
           <Route path="/hackathon" element={<Placeholder title="Hackathon" />} />

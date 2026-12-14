@@ -7,6 +7,7 @@ const dsLab = `DS Lab · ${site.student}`
 // Preloader word for the current route.
 export function pageMark(pathname) {
   if (pathname === '/') return site.mark
+  if (pathname === '/profile') return 'PROFILE'
   if (pathname === '/ds') return 'DS'
   if (pathname === '/cc') return 'CC'
   if (pathname === '/hackathon') return 'HACKATHON'
@@ -30,6 +31,10 @@ export function pageMeta(pathname) {
     '/': {
       title: `Home — ${record}`,
       description: `Coursework, experiments and notes for ${site.student}, organised by subject.`
+    },
+    '/profile': {
+      title: `Profile — ${record}`,
+      description: `Student profile and ID card details for ${site.student}.`
     },
     '/ds': {
       title: `DS Lab — ${record}`,

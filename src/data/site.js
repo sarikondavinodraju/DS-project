@@ -37,6 +37,7 @@ export const subjectMenu = [
 
 export const footerPages = [
   ['/', 'Home'],
+  ['/profile', 'Profile'],
   ['/cc', 'CC'],
   ['/experiments', 'DS — Experiments'],
   ['/modules', 'DS — Modules'],
@@ -51,6 +52,7 @@ export const footerPages = [
 // input is empty; everything else is still searchable by typing.
 export const searchPages = [
   { type: 'PAGE', title: 'Home', sub: 'Student record', to: '/', text: 'student record home landing page', quick: true },
+  { type: 'PAGE', title: 'Profile', sub: 'Student ID card', to: '/profile', text: 'profile student id card roll number branch section', quick: true },
   { type: 'PAGE', title: 'CC', sub: 'Cloud Computing', to: '/cc', text: 'cloud computing course handout', quick: true },
   { type: 'PAGE', title: 'Hackathon', sub: 'Event notes', to: '/hackathon', text: 'hackathon event notes submissions', quick: true },
   { type: 'PAGE', title: 'Projects', sub: 'Course projects', to: '/projects', text: 'course projects write ups', quick: true },
