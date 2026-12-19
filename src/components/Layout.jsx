@@ -81,13 +81,15 @@ export default function Layout() {
       <Background3D />
       <header className="sticky top-0 z-50 border-b border-white/10 bg-[#060a1a]/70 backdrop-blur-xl">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center gap-4">
-          <Link to="/" className="flex items-center gap-3 shrink-0" aria-label={`${site.name} home`}>
-            <span className="h-10 w-10 rounded-xl bg-gradient-to-br from-orange-500 to-sky-600 grid place-items-center text-xs font-extrabold tracking-wider" aria-hidden="true">{site.mark}</span>
-            <span className="leading-tight hidden sm:block">
-              <span className="block text-[11px] tracking-[0.2em] text-slate-400">{site.name}</span>
-              <span className="block text-sm font-semibold">{site.sub}</span>
-            </span>
-          </Link>
+          <div className="flex items-center gap-3 shrink-0">
+            <Link to="/profile" className="h-10 w-10 rounded-xl overflow-hidden ring-1 ring-orange-400/40 shrink-0" aria-label={`${student.name} profile`} title="Profile">
+              <StudentAvatar className="h-full w-full" alt="Profile" />
+            </Link>
+            <Link to="/" className="leading-tight hidden min-[380px]:block" aria-label={`${site.name} home`}>
+              <span className="block text-[10px] tracking-[0.12em] sm:text-[11px] sm:tracking-[0.2em] text-slate-400">{site.name}</span>
+              <span className="hidden sm:block text-sm font-semibold">{site.sub}</span>
+            </Link>
+          </div>
 
           <nav className="hidden lg:flex items-center gap-0.5 ml-auto" aria-label="Main">
             {mainNav.map((item) => item.subjects ? (
@@ -147,9 +149,6 @@ export default function Layout() {
               <button className="btn-ghost !p-2" onClick={() => setBell(!bell)} aria-label="Notifications"><Bell size={18} /></button>
               {bell && <div className="absolute right-0 mt-2 w-56 glass !bg-[#0b1226] p-3 text-sm text-slate-300">No new notifications.</div>}
             </div>
-            <Link to="/profile" className="h-9 w-9 rounded-full overflow-hidden ring-1 ring-orange-400/40 shrink-0" aria-label={`${student.name} profile`} title="Profile">
-              <StudentAvatar className="h-full w-full" alt="Profile" />
-            </Link>
             <button className="btn-ghost !p-2 lg:hidden" onClick={() => setMenu(!menu)} aria-label="Menu" aria-expanded={menu}>{menu ? <X size={18} /> : <Menu size={18} />}</button>
           </div>
         </div>
@@ -189,7 +188,7 @@ export default function Layout() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8 grid gap-8 md:grid-cols-[1.1fr_2fr_auto] text-sm">
           <div>
             <Link to="/" className="flex items-center gap-3" aria-label={`${site.name} home`}>
-              <span className="h-9 w-9 rounded-xl bg-gradient-to-br from-orange-500 to-sky-600 grid place-items-center text-[10px] font-extrabold tracking-wider" aria-hidden="true">{site.mark}</span>
+              <StudentAvatar className="h-9 w-9 rounded-xl ring-1 ring-orange-400/40 shrink-0" alt="" />
               <span className="leading-tight">
                 <span className="block font-semibold tracking-wide">{site.name}</span>
                 <span className="block text-xs text-slate-400">{site.sub}</span>

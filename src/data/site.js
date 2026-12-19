@@ -1,11 +1,11 @@
 import student from './student'
 
-// Neutral site brand. The student's initials are used as the mark.
+// Site brand. The student photo is used as the brand mark in the header.
 export const site = {
-  mark: 'VR',
-  name: 'STUDENT RECORD',
+  mark: 'DL',
+  name: 'DIGITAL LIBRARY',
   sub: 'COURSEWORK & EXPERIMENTS',
-  footer: 'Student record — coursework and experiments.',
+  footer: 'Digital library — coursework and experiments.',
   student: student.name,
   year: 2026
 }
@@ -51,7 +51,7 @@ export const footerPages = [
 // Static entries for the command palette. `quick` items are shown when the
 // input is empty; everything else is still searchable by typing.
 export const searchPages = [
-  { type: 'PAGE', title: 'Home', sub: 'Student record', to: '/', text: 'student record home landing page', quick: true },
+  { type: 'PAGE', title: 'Home', sub: 'Digital library', to: '/', text: 'digital library home landing page', quick: true },
   { type: 'PAGE', title: 'Profile', sub: 'Student ID card', to: '/profile', text: 'profile student id card roll number branch section', quick: true },
   { type: 'PAGE', title: 'CC', sub: 'Cloud Computing', to: '/cc', text: 'cloud computing course handout', quick: true },
   { type: 'PAGE', title: 'Hackathon', sub: 'Event notes', to: '/hackathon', text: 'hackathon event notes submissions', quick: true },

@@ -1,7 +1,7 @@
 import { site } from '../data/site'
 import tools from '../data/tools'
 
-const record = `Student Record · ${site.student}`
+const record = `Digital Library · ${site.student}`
 const dsLab = `DS Lab · ${site.student}`
 
 // Preloader word for the current route.

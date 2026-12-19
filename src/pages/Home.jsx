@@ -18,7 +18,7 @@ export default function Home() {
   return (
     <PageWrap>
       <section className="mb-10 max-w-3xl">
-        <p className="text-sm tracking-[0.3em] text-orange-300">STUDENT RECORD · {site.year}</p>
+        <p className="text-sm tracking-[0.3em] text-orange-300">{site.name} · {site.year}</p>
         <h1 className="text-4xl sm:text-6xl font-extrabold mt-3 tracking-tight bg-gradient-to-r from-white via-orange-200 to-sky-300 bg-clip-text text-transparent">{student.name}</h1>
         <p className="mt-4 text-lg text-slate-300">Coursework, experiments and notes, organised by subject.</p>
       </section>
